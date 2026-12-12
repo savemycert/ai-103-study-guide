@@ -13,7 +13,7 @@ For many more, with the same explanation on every option, use the [AI-103 practi
 - **a.** A small language model such as Phi-4-mini
 - **b.** A large multimodal model such as gpt-4.1
 - **c.** An embedding model such as text-embedding-3-large
-- **d.** A reasoning model such as o4-mini with high effort
+- **d.** A reasoning model such as gpt-5.6-terra with high effort
 
 <details>
 <summary>Show answer and explanation</summary>
