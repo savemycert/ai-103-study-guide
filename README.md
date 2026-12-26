@@ -1,8 +1,8 @@
 # AI-103 Study Guide: Microsoft Certified: Azure AI Apps and Agents Developer Associate
 
-A free, open study guide for the **Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -64,11 +64,11 @@ Microsoft publishes each weight as a range (for example 30–35%). The figures h
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Plan and manage an Azure AI solution
 
-**Weight: 28%.** Choosing Foundry models and services, setting up Foundry projects and deployments with CI/CD, managing quotas, monitoring and security, and implementing responsible AI controls across generative and agentic systems. Official weighting 25–30%.
+**Weight: 28%.** Choosing Foundry models and services, setting up Foundry projects and deployments with CI/CD, managing quotas, monitoring and security, and implementing responsible AI controls across generative and agentic systems.
 
 📝 Revision notes: [Domain 1: Plan and manage an Azure AI solution](notes/domain-1-plan-and-manage-an-azure-ai-solution.md)
 
@@ -95,7 +95,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Implement generative AI and agentic solutions
 
-**Weight: 33%.** Building generative applications and agents with Microsoft Foundry: model deployment, RAG, tool-augmented and multi-agent workflows, evaluation, prompt and parameter tuning, and observability. Official weighting 30–35%.
+**Weight: 33%.** Building generative applications and agents with Microsoft Foundry: model deployment, RAG, tool-augmented and multi-agent workflows, evaluation, prompt and parameter tuning, and observability.
 
 📝 Revision notes: [Domain 2: Implement generative AI and agentic solutions](notes/domain-2-implement-generative-ai-and-agentic-solutions.md)
 
@@ -117,7 +117,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Implement computer vision solutions
 
-**Weight: 13%.** Image and video generation and editing, multimodal understanding with Azure Content Understanding, and responsible AI for visual content. Official weighting 10–15%.
+**Weight: 13%.** Image and video generation and editing, multimodal understanding with Azure Content Understanding, and responsible AI for visual content.
 
 📝 Revision notes: [Domain 3: Implement computer vision solutions](notes/domain-3-implement-computer-vision-solutions.md)
 
@@ -139,7 +139,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 4: Implement text analysis solutions
 
-**Weight: 13%.** Language-model text analysis (entities, summaries, structured JSON, sentiment, translation) and speech-to-text, text-to-speech and speech translation for agents. Official weighting 10–15%.
+**Weight: 13%.** Language-model text analysis (entities, summaries, structured JSON, sentiment, translation) and speech-to-text, text-to-speech and speech translation for agents.
 
 📝 Revision notes: [Domain 4: Implement text analysis solutions](notes/domain-4-implement-text-analysis-solutions.md)
 
@@ -156,7 +156,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 5: Implement information extraction solutions
 
-**Weight: 13%.** Retrieval and grounding pipelines (ingestion, semantic/hybrid/vector search, enrichment, OCR) and document extraction with Content Understanding. Official weighting 10–15%.
+**Weight: 13%.** Retrieval and grounding pipelines (ingestion, semantic/hybrid/vector search, enrichment, OCR) and document extraction with Content Understanding.
 
 📝 Revision notes: [Domain 5: Implement information extraction solutions](notes/domain-5-implement-information-extraction-solutions.md)
 
@@ -173,10 +173,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for AI-103
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [AI-103 revision notes](https://www.savemycert.com/revision/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [AI-103 revision notes](https://www.savemycert.com/revision/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [AI-103 practice questions](https://www.savemycert.com/practice/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [AI-103 mock exam](https://www.savemycert.com/mocks/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [AI-103 mock exam](https://www.savemycert.com/mocks/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [AI-103 cheat sheet](https://www.savemycert.com/cheat-sheet/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -187,9 +187,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [Microsoft AI-103 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103): the official source (Microsoft Learn)
 - [AI-103 certification overview](https://www.savemycert.com/certifications/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide)
-- [AI-103 revision notes](https://www.savemycert.com/revision/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide): every lesson, free to read
+- [AI-103 revision notes](https://www.savemycert.com/revision/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide): every lesson, free with an account
 - [AI-103 practice questions](https://www.savemycert.com/practice/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide): with an explanation on every option
-- [AI-103 mock exams](https://www.savemycert.com/mocks/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide): full-length and timed
+- [AI-103 mock exams](https://www.savemycert.com/mocks/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [AI-103 cheat sheet](https://www.savemycert.com/cheat-sheet/azure-ai-apps-agents-developer-associate/?utm_source=github&utm_medium=readme&utm_campaign=ai-103-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
